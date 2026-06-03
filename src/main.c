@@ -22,7 +22,7 @@ int main(void) {
     /* EXTICR[n]
      n = 0:EXTICR1 - 1:EXTICR2 - 2:EXTICR3 - 3:EXTICR4
     */
-    AFIO->EXTICR[0] &= ~(0xF << (PA3 * 4)); // EXTICR[0] controla EXTI0–3, y PA = 0000
+    AFIO->EXTICR[0] |=  (0x0 << (PA3 * 4)); // EXTICR[0] controla EXTI0–3, y PA = 0000
     AFIO->EXTICR[1] |=  (0x2 << ((PC7%4)*4));
     /* PARA USAR PINES DEL 4 EN ADELANTE USAR ESTA LÍNEA DE CÓDIGO
     
